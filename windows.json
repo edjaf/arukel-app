@@ -1,0 +1,12 @@
+{
+ "schema": 1,
+ "app_id": "app.arukel.planner",
+ "version": "0.5.1",
+ "notes": "The first Arukel version that updates itself.",
+ "platforms": {
+  "windows-x86_64-nsis": {
+   "url": "https://edjaf.github.io/arukel-app/Arukel_0.5.1_x64-setup.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaU9rUXpPR3IrQ0M0LzYrbkE3eVZtUUZCOVIyM2x6dWxxa000ZEI1eVdMSkh5NG1Id0R4Tno5UjdndXFQY0pvMGE3OHZkVFdQYmUwYTV5TGRDajNNbDdFUUhjVWRZSWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTExNjMwCWZpbGU6QXJ1a2VsXzAuNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMQpONTg0N1AyaTlPM1VZaU1nZld6WEV2QXhRNHZDQkUxdlVNeHpQa2Rhd1B2WThhMXM5V1VDYUc2c2lYY1VNZXh1STRZUkJXTE1OckdUNmdIQnFzMFRDdz09Cg=="
+  }
+ }
+}
