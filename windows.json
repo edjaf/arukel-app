@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "app_id": "app.arukel.planner",
- "version": "0.6.0",
- "notes": "Keep your plan the same on your computers: sign in with Microsoft in Settings, then turn on sync. It is off until you do, and your plan is encrypted before it leaves this computer.\nNew: a short tutorial, in Settings under About.",
+ "version": "0.7.0",
+ "notes": "A new look for Today, To do, Review and the calendar, with taller hours and room for full task names.\nQuicker adding, repeats on the days you pick, work hours on Today, and right-click menus.\nTinodia now speaks Portuguese and Spanish, with the tutorial in both.",
  "platforms": {
   "windows-x86_64-nsis": {
-   "url": "https://edjaf.github.io/arukel-app/Tinodia_0.6.0_x64-setup.exe",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaU9rUXpPR3IrQ044aG9GclpsNUdXNWJSTFRJSDhHS0hYQlM2THpaVjFZQjJpMVhFQkVRVVVWVjh5SWd5SENLZ2UzZGo5TkZ5dUNpQm1Fc2YzdzJQeUZlelAyRFNaSndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTczMDMyCWZpbGU6VGlub2RpYV8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKNEdKc011ZWp2TDNldGtFLzc1clNQSGZLV05TSk9na2toL1EySzI0bUhPMkZHMlNialc4S3U0ZHJkcXF5S3BGSjJFNHJ4aU5haGlKcWJvckMrRGdXQlE9PQo="
+   "url": "https://edjaf.github.io/arukel-app/Tinodia_0.7.0_x64-setup.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaU9rUXpPR3IrQ0Y3ZkpMR2dnWE9UM2ZtWDRobmFMdXlwTUNMeWVwbkFITHVBcnlMVytKWnBNUkkxZE5wZk1Dc3BmR3RhbGJuRDBiQ0ptUjREVU9ZOE5aYitSSUV6ZmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0Njc3CWZpbGU6VGlub2RpYV8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKdmFYbEExUitrTHVvS0pWMzhpVDQySGdnNGVkYTdPSnVLNXM1alZFeGFKbjBlZU5hS05IaFc0ekRYd1FqditIZVFxbXNJOFdHTEpJN1gzeDZjUU9MQkE9PQo="
   }
  }
 }
