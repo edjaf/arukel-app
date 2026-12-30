@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "app_id": "app.arukel.planner",
- "version": "0.7.0",
- "notes": "A new look for Today, To do, Review and the calendar, with taller hours and room for full task names.\nQuicker adding, repeats on the days you pick, work hours on Today, and right-click menus.\nTinodia now speaks Portuguese and Spanish, with the tutorial in both.",
+ "version": "0.8.0",
+ "notes": "See your free time in a tidier week, with a line for each part of the day instead of empty hours.\nA month review of where your time went, and work days you can change or take off in one place.\nA calmer chat with Yara, Settings in groups, and Delete my plan.",
  "platforms": {
   "windows-x86_64-nsis": {
-   "url": "https://edjaf.github.io/arukel-app/Tinodia_0.7.0_x64-setup.exe",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaU9rUXpPR3IrQ0Y3ZkpMR2dnWE9UM2ZtWDRobmFMdXlwTUNMeWVwbkFITHVBcnlMVytKWnBNUkkxZE5wZk1Dc3BmR3RhbGJuRDBiQ0ptUjREVU9ZOE5aYitSSUV6ZmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0Njc3CWZpbGU6VGlub2RpYV8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKdmFYbEExUitrTHVvS0pWMzhpVDQySGdnNGVkYTdPSnVLNXM1alZFeGFKbjBlZU5hS05IaFc0ekRYd1FqditIZVFxbXNJOFdHTEpJN1gzeDZjUU9MQkE9PQo="
+   "url": "https://edjaf.github.io/arukel-app/Tinodia_0.8.0_x64-setup.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaU9rUXpPR3IrQ0cvM25KZ1ZvdVUwU2o2RkZ4SjRYcDJaWVJodURiejNJWlJNVjZCZ0ZDNWc3K3VTN1I4VEZQVUtHRjgrT2lndlJEQzhlMnoxVFhZZ1ZKQStLT3ltQXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjczMDc5CWZpbGU6VGlub2RpYV8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKMHUyeDBTaGxHaVh3MHNvRlB1anNBZEtlamY3dDJsWmdiTUQ4bUVUWUl6OEM0WUlFU1B5VnRzWXlWZ2tJam52WmkrM1hZY01jUDhLeVZtSnIrVkllRFE9PQo="
   }
  }
 }
